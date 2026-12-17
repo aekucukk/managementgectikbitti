@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Management Ch. 1–8 Test</title>
+<meta name="claude:search" content="A cute pastel study app for a management course, chapters 1 to 8, with 75 multiple-choice questions at easy, medium and hard levels. It has a learning mode that explains each answer in Turkish right away and an exam mode that shows explanations at the end, a score out of 100, right, wrong and blank counts, success by chapter, bookmarks, resume where you left off, exam tactics and a quick review of key terms. A little owl mascot cheers on right answers; light and dark themes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff4f7,#1c1828);--bg2:light-dark(#efe9ff,#2a2340);--ink:light-dark(#3b2a4a,#f4ecff);--panel:light-dark(#fff,#272138);--mute:light-dark(#857392,#b9aacb);--line:light-dark(#f2dbe6,#40375a);--acc:#ff6fa5;--acc2:#a78bfa;--sun:light-dark(#f4b400,#ffd166);--sunbg:light-dark(#fff4d6,#3a3220);--ok:light-dark(#2a9466,#6ee7b7);--okbg:light-dark(#e3f8ee,#1b3830);--bad:light-dark(#e0434b,#ff9aa2);--badbg:light-dark(#ffe8ea,#3d2230);--sel:light-dark(#e9e2ff,#3a3160)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(circle at 12% 8%,var(--bg2),transparent 42%),radial-gradient(circle at 92% 85%,var(--bg2),transparent 40%),var(--bg);background-attachment:fixed;color:var(--ink);font:17px/1.55 "Fredoka",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.deco{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.deco svg{position:absolute;opacity:.5;animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-16px) rotate(12deg)}}
+.wrap{max-width:800px;margin:0 auto;position:relative;z-index:1}
+header{position:relative;z-index:1;padding:22px 16px 0}
+.hero{display:flex;align-items:center;gap:16px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border-radius:28px;padding:18px 22px;box-shadow:0 10px 30px -12px var(--acc)}
+.hero .pet{width:88px;flex:none}
+h1{font-size:clamp(27px,6vw,40px);line-height:1.05;margin:0 0 4px;font-weight:700}
+.sub{margin:0;opacity:.95;font-size:16px}
+.top{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0;align-items:center}
+.top button{background:var(--panel);border:2px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px;font-weight:600;font-size:15px;transition:transform .15s}
+.top button:hover{transform:translateY(-2px)}
+.top button[aria-current=page]{background:var(--acc);border-color:var(--acc);color:#fff}
+.top .sp{flex:1}
+.top .cnt{display:inline-block;min-width:22px;padding:0 6px;margin-left:4px;border-radius:99px;background:var(--sunbg);color:var(--ink);font-size:13px}
+</style>
+<div class="deco" aria-hidden="true">
+<svg style="left:4%;top:18%;width:26px" viewBox="0 0 24 24"><path fill="#ffd166" d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg>
+<svg style="right:6%;top:12%;width:22px;animation-delay:-2s" viewBox="0 0 24 24"><path fill="#ff6fa5" d="M12 21s-8-5.2-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.8-8 11-8 11z"/></svg>
+<svg style="left:7%;top:62%;width:20px;animation-delay:-4s" viewBox="0 0 24 24"><path fill="#a78bfa" d="M12 21s-8-5.2-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.8-8 11-8 11z"/></svg>
+<svg style="right:5%;top:55%;width:30px;animation-delay:-1s" viewBox="0 0 24 24"><path fill="#ffd166" d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg>
+<svg style="left:46%;top:90%;width:18px;animation-delay:-3s" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#7dd3c0"/></svg>
+<svg style="right:28%;top:93%;width:24px;animation-delay:-5s" viewBox="0 0 24 24"><path fill="#ff6fa5" d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg>
+</div>
+<template id="owl">
+<svg viewBox="0 0 120 120" class="owl" aria-hidden="true">
+ <ellipse cx="60" cy="114" rx="30" ry="4" fill="#000" opacity=".08"/>
+ <path d="M24 70c0-26 16-44 36-44s36 18 36 44-16 40-36 40-36-14-36-40z" fill="#c9b3ff"/>
+ <path d="M38 78c0-12 10-20 22-20s22 8 22 20-10 26-22 26-22-14-22-26z" fill="#f3ecff"/>
+ <path d="M44 86q4 3 8 0M56 92q4 3 8 0M68 86q4 3 8 0" stroke="#c9b3ff" stroke-width="2" fill="none" stroke-linecap="round"/>
+ <path class="wing l" d="M26 70q-12 10-6 26q8-4 12-14z" fill="#b39cf5"/>
+ <path class="wing r" d="M94 70q12 10 6 26q-8-4-12-14z" fill="#b39cf5"/>
+ <circle cx="44" cy="58" r="14" fill="#fff"/><circle cx="76" cy="58" r="14" fill="#fff"/>
+ <g class="e-norm"><circle cx="46" cy="59" r="6.5" fill="#3b2a4a"/><circle cx="74" cy="59" r="6.5" fill="#3b2a4a"/><circle cx="48" cy="56.5" r="2.2" fill="#fff"/><circle cx="76" cy="56.5" r="2.2" fill="#fff"/></g>
+ <g class="e-happy" fill="none" stroke="#3b2a4a" stroke-width="3.5" stroke-linecap="round"><path d="M37 61q7-9 14 0"/><path d="M69 61q7-9 14 0"/></g>
+ <g class="e-sad"><path d="M38 56q6 4 12 2M70 58q6 2 12-2" stroke="#3b2a4a" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="45" cy="62" r="5" fill="#3b2a4a"/><circle cx="75" cy="62" r="5" fill="#3b2a4a"/><path d="M52 66q2 6 0 9q-3-3 0-9z" fill="#7cc6ff"/></g>
+ <path d="M56 68l4 6 4-6z" fill="#ffb347"/>
+ <ellipse cx="34" cy="72" rx="5" ry="3" fill="#ff9ec4" opacity=".8"/><ellipse cx="86" cy="72" rx="5" ry="3" fill="#ff9ec4" opacity=".8"/>
+ <path d="M30 34l30-12 30 12-30 12z" fill="#3b2a4a"/><path d="M44 40v8q16 7 32 0v-8l-16 6z" fill="#4b3a5c"/>
+ <path d="M88 35v14" stroke="#ffd166" stroke-width="2.5"/><circle cx="88" cy="51" r="3.5" fill="#ffd166"/>
+</svg>
+</template>
+<style>
+.owl .e-happy,.owl .e-sad{display:none}
+.ok .owl .e-norm,.bad .owl .e-norm{display:none}
+.ok .owl .e-happy{display:inline}.bad .owl .e-sad{display:inline}
+.pet{animation:bob 3s ease-in-out infinite}
+.pet.ok{animation:jump .6s ease-out 2}
+.pet.bad{animation:shake .5s ease-in-out}
+.pet.ok .wing.l{transform-origin:30px 72px;animation:flapL .3s ease-in-out 4}
+.pet.ok .wing.r{transform-origin:90px 72px;animation:flapR .3s ease-in-out 4}
+@keyframes bob{50%{transform:translateY(-5px)}}
+@keyframes jump{30%{transform:translateY(-18px) scale(1.05)}60%{transform:translateY(0) scale(.97)}}
+@keyframes shake{20%,60%{transform:rotate(-7deg)}40%,80%{transform:rotate(7deg)}}
+@keyframes flapL{50%{transform:rotate(-25deg)}}
+@keyframes flapR{50%{transform:rotate(25deg)}}
+</style>
+<header><div class="wrap">
+<div class="hero">
+ <div class="pet" id="heroPet"></div>
+ <div><h1>Management Ch. 1–8</h1>
+ <p class="sub">75 soru · Easy, Medium, Hard · öğrenme ve sınav modu</p></div>
+</div>
+<nav class="top" id="top" aria-label="Menü">
+<button data-act="home" id="n-home">Testler</button>
+<button data-act="review" id="n-review">Taktikler ve hızlı tekrar</button>
+<button data-act="marks" id="n-marks">İşaretlilerim<span class="cnt" id="bmc">0</span></button>
+<span class="sp"></span>
+<button data-act="sound" id="snd">Ses: açık</button>
+<button data-act="theme" id="thm">Koyu tema</button>
+</nav>
+</div></header>
+<style>
+main{padding:18px 16px 56px;position:relative;z-index:1}
+.card{background:var(--panel);border-radius:26px;padding:22px;border:2px solid var(--line);box-shadow:0 12px 30px -18px var(--acc2);margin-bottom:16px}
+h2{font-size:clamp(22px,4.5vw,28px);line-height:1.15;margin:0 0 10px}
+h3{font-size:19px;margin:0 0 8px}
+.muted{color:var(--mute)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.seg button{text-align:left;background:var(--bg);border:2px solid var(--line);border-radius:20px;padding:14px 16px;min-height:44px}
+.seg button b{display:block;font-size:18px}
+.seg button span{font-size:14px;color:var(--mute)}
+.seg button[aria-pressed=true]{border-color:var(--acc);background:var(--sel)}
+.lvls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.lvl{background:var(--bg);border:2px solid var(--line);border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.lvl .tag{align-self:flex-start;font-size:13px;font-weight:600;border-radius:99px;padding:2px 10px;color:#fff}
+.lvl h3{margin:0;font-size:22px}
+.lvl p{margin:0;font-size:15px}
+.minibar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.minibar i{display:block;height:100%;background:var(--acc)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.b{border-radius:99px;padding:10px 18px;min-height:44px;font-weight:600;border:2px solid var(--acc);background:transparent;color:var(--acc)}
+.b.p{background:linear-gradient(135deg,var(--acc),var(--acc2));border-color:transparent;color:#fff;box-shadow:0 8px 18px -10px var(--acc)}
+.b.s{border-color:var(--line);color:var(--ink)}
+.b:disabled{opacity:.45;cursor:default}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:8px 16px;margin:0;padding:0;list-style:none;font-size:15px}
+.feat li::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--acc2);margin-right:8px}
+</style>
+<style>
+.bar{height:14px;background:var(--panel);border:2px solid var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:repeating-linear-gradient(45deg,var(--acc),var(--acc) 10px,#ff8fbb 10px,#ff8fbb 20px);border-radius:99px;transition:width .4s}
+.meta{display:flex;justify-content:space-between;gap:8px 14px;flex-wrap:wrap;color:var(--mute);font-size:15px;margin:8px 4px 14px}
+.meta b{color:var(--ink)}
+.chip{display:inline-block;font-size:13px;font-weight:600;border-radius:99px;padding:2px 10px;background:var(--bg2);color:var(--acc2)}
+.qhead{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px}
+.qhead .pet{width:62px;flex:none}
+.q{font-size:clamp(19px,3.4vw,22px);line-height:1.32;font-weight:600;margin:6px 0 0}
+.qtools{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.bm{background:var(--bg);border:2px solid var(--line);border-radius:99px;padding:6px 14px;min-height:40px;font-size:15px;font-weight:600;display:inline-flex;gap:6px;align-items:center}
+.bm svg{width:18px;height:18px}
+.bm[aria-pressed=true]{background:var(--sunbg);border-color:var(--sun)}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;background:var(--bg);border:2px solid var(--line);border-radius:18px;padding:12px 16px;min-height:54px;transition:transform .12s,border-color .15s;display:flex;gap:12px;align-items:center}
+.opt b{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--bg2);color:var(--acc2);font-size:15px}
+.opt:hover:not(:disabled){border-color:var(--acc);transform:translateY(-2px)}
+.opt:disabled{cursor:default}
+.opt.sel{background:var(--sel);border-color:var(--acc2)}.opt.sel b{background:var(--acc2);color:#fff}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}.opt.ok b{background:var(--ok);color:#fff}
+.opt.bad{background:var(--badbg);border-color:var(--bad)}.opt.bad b{background:var(--bad);color:#fff}
+.hint{margin-top:12px;font-size:15px;color:var(--mute)}
+.hint button{background:var(--bg2);border:0;border-radius:99px;padding:6px 14px;color:var(--acc2);font-weight:600}
+.fb{margin-top:16px;border-radius:20px;padding:16px 18px;animation:pop .4s cubic-bezier(.3,1.6,.5,1)}
+.fb.ok{background:var(--okbg)}.fb.bad{background:var(--badbg)}
+.fb h4{margin:0 0 6px;font-size:22px}
+.fb.ok h4{color:var(--ok)}.fb.bad h4{color:var(--bad)}
+.fb p{margin:0 0 6px}
+.streak{font-weight:600;color:var(--acc)}
+@keyframes pop{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
+.ctrl{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.ctrl .sp{flex:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px}
+.grid button{position:relative;min-height:42px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:600;font-size:15px}
+.grid button.cur{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.grid button.an{background:var(--sel);border-color:var(--acc2)}
+.grid button.ok{background:var(--okbg);border-color:var(--ok)}
+.grid button.bad{background:var(--badbg);border-color:var(--bad)}
+.grid button.mk::after{content:"";position:absolute;top:-4px;right:-4px;width:12px;height:12px;border-radius:50%;background:var(--sun);border:2px solid var(--panel)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:5px;vertical-align:-1px;border:2px solid var(--line)}
+.confirm{margin-top:14px;background:var(--sunbg);border-radius:18px;padding:14px 16px}
+.confirm p{margin:0 0 10px}
+</style>
+<style>
+.end{text-align:center}
+.end .pet{width:120px;margin:0 auto}
+.big{font-size:clamp(64px,16vw,100px);font-weight:700;line-height:1;background:linear-gradient(135deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent;margin:4px 0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 4px}
+.stat{border-radius:18px;padding:12px 8px;text-align:center}
+.stat b{display:block;font-size:30px;line-height:1.1}
+.stat.ok{background:var(--okbg)}.stat.ok b{color:var(--ok)}
+.stat.bad{background:var(--badbg)}.stat.bad b{color:var(--bad)}
+.stat.em{background:var(--bg2)}.stat.em b{color:var(--acc2)}
+.chrow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) 4.5em;gap:10px;align-items:center;padding:7px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.chrow:last-child{border-bottom:0}
+.chrow .tr{height:14px;background:var(--line);border-radius:99px;overflow:hidden}
+.chrow .tr i{display:block;height:100%;border-radius:99px}
+.chrow .pc{text-align:right;font-weight:600}
+.tip{margin-top:12px;background:var(--sunbg);border-radius:16px;padding:12px 14px;font-size:15px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.filters button{border-radius:99px;padding:6px 14px;min-height:40px;border:2px solid var(--line);background:var(--bg);font-weight:600;font-size:15px}
+.filters button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.rv{border:2px solid var(--line);border-radius:18px;padding:14px 16px;margin-bottom:10px}
+.rv.ok{border-color:var(--ok)}.rv.bad{border-color:var(--bad)}.rv.em{border-style:dashed}
+.rv .h{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px;font-size:14px}
+.rv .qq{font-weight:600;margin:0 0 8px}
+.rv p{margin:0 0 6px;font-size:15px}
+.st{font-weight:700;border-radius:99px;padding:1px 10px;font-size:13px}
+.st.ok{background:var(--okbg);color:var(--ok)}.st.bad{background:var(--badbg);color:var(--bad)}.st.em{background:var(--bg2);color:var(--acc2)}
+.ex{background:var(--bg);border-radius:12px;padding:10px 12px}
+details{border:2px solid var(--line);border-radius:18px;padding:0 16px;margin-bottom:10px;background:var(--bg)}
+summary{cursor:pointer;font-weight:600;padding:13px 0;min-height:44px}
+details ul{margin:0 0 14px;padding-left:20px}
+details li{margin-bottom:6px;font-size:15.5px}
+.tactics{margin:0;padding-left:22px}
+.tactics li{margin-bottom:8px}
+.formula{display:grid;gap:8px;margin-top:8px}
+.formula div{background:var(--bg2);border-radius:14px;padding:10px 14px;font-size:15.5px}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9}
+.confetti i{position:absolute;top:-14px;width:10px;height:10px;border-radius:3px;animation:fall 2.4s linear forwards}
+.confetti i:nth-child(3n){border-radius:50%}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:0 16px 30px;position:relative;z-index:1}
+@media(max-width:520px){.seg{grid-template-columns:1fr}.chrow{grid-template-columns:minmax(0,1fr) 4em}.chrow .tr{grid-column:1/-1;order:3}}
+</style>
+<main><div class="wrap" id="app"><p class="muted">Yükleniyor…</p></div></main>
+<footer>Bol şans! Baykuş seninle. İlerlemen bu tarayıcıda saklanır.</footer>
+<div class="confetti" id="cf"></div>
+<script>
+{
+const CH={1:"Managers and You in the Workplace",2:"Decision Making",3:"Global Management",4:"Valuing a Diverse Workforce",5:"Socially-Conscious Management",6:"Managing Change",7:"Constraints on Managers",8:"Planning and Goal-Setting"};
+const RAW={
+easy:[
+[1,"Who is a manager?",["Someone who coordinates and oversees the work of other people so organizational goals can be accomplished","Someone responsible only for their own work","Anyone who owns shares in the company","The most technically skilled employee in a department"],"Yönetici, başkalarının işini koordine eden ve denetleyen kişidir; amaç örgütsel hedeflere ulaşmaktır. Yönetici olmayan çalışanlar yalnızca kendi işlerinden sorumludur."],
+[1,"'Doing things right' (getting the most output from the least input) describes:",["Efficiency","Effectiveness","Controlling","Innovation"],"Efficiency (verimlilik) 'işi doğru yapmak'tır: en az girdiyle en çok çıktı, yani araçlarla ilgilidir. Effectiveness (etkinlik) 'doğru işi yapmak'tır: hedefe ulaşmak, yani sonuçla ilgilidir."],
+[1,"Which of the following is NOT one of the four management functions?",["Budgeting","Planning","Leading","Controlling"],"Dört yönetim fonksiyonu: planning, organizing, leading, controlling (kısaca POLC). Budgeting bir görevdir, fonksiyon değildir."],
+[1,"Which manager makes organization-wide decisions and plans that affect the entire organization?",["Top manager (e.g., CEO)","First-line manager","Middle manager","Non-managerial employee"],"Top managers (CEO, başkan, VP) tüm örgütü etkileyen kararları ve planları yapar. Middle managers first-line yöneticileri, first-line managers ise yönetici olmayan çalışanları yönetir."],
+[2,"What is a decision?",["A choice among two or more alternatives","An obstacle to achieving a goal","An explicit statement of what can or cannot be done","A document outlining how goals will be met"],"Decision (karar), iki veya daha fazla alternatif arasından seçim yapmaktır. Diğer şıklar sırasıyla problem, rule ve plan tanımlarıdır."],
+[2,"What is the FIRST step of the eight-step decision-making process?",["Identify a problem","Identify decision criteria","Develop alternatives","Allocate weights to the criteria"],"8 adımlı süreç problemi tanımlamakla başlar: mevcut durum ile istenen durum arasındaki fark. Sonra kriterler, ağırlıklar, alternatifler, analiz, seçim, uygulama ve değerlendirme gelir."],
+[2,"To 'satisfice' means to:",["Accept a solution that is 'good enough'","Choose the alternative that maximizes value","Postpone the decision until more data arrives","Satisfy every stakeholder equally"],"Bounded rationality (sınırlı rasyonellik) altında yöneticiler satisfice eder: en iyisini aramak yerine 'yeterince iyi' çözümü kabul ederler."],
+[2,"Believing after the fact that an outcome could have been predicted is called:",["Hindsight bias","Anchoring effect","Framing bias","Randomness bias"],"Hindsight bias (geriye dönük yanlılık): sonuç belli olduktan sonra 'ben bunu zaten biliyordum' diye düşünmektir."],
+[3,"Viewing the world solely through your own perspective, and failing to see differences between people, is called:",["Parochialism","Geocentrism","Polycentrism","Cultural intelligence"],"Parochialism (dar görüşlülük), dünyaya yalnızca kendi bakış açından bakmak ve insanlar arasındaki farkları görememektir."],
+[3,"Making products domestically and selling them abroad is called:",["Exporting","Importing","Licensing","Global sourcing"],"Exporting (ihracat): ürünü kendi ülkende üretip yurt dışında satmak. Importing (ithalat) bunun tersidir: yurt dışında üretileni alıp içeride satmak."],
+[3,"According to the slides, the European Union (EU) is:",["A union of 28 democratic European nations forming a unified economic and trade entity","A trading alliance of 10 Southeast Asian nations","An agreement among Mexico, Canada and the U.S.","A global organization that sets rules of trade among 161 countries"],"Slaytlara göre AB, euroyu ortak para birimi olarak kullanan 28 demokratik Avrupa ülkesinden oluşan ekonomik ve ticari birliktir. Diğer şıklar ASEAN, NAFTA ve WTO'yu tanımlar."],
+[4,"Workforce diversity is defined as:",["The ways people in an organization are different from AND similar to one another","The number of minorities in a company","Complying with equal employment laws","The ratio of women to men in management"],"Workforce diversity, çalışanların birbirinden hem farklı hem de benzer olduğu yönleri kapsar; sadece azınlık sayısı ya da yasal uyum değildir."],
+[4,"The invisible barrier that keeps women and minorities out of top management positions is called the:",["Glass ceiling","Steel wall","Stereotype","Bias"],"Glass ceiling (cam tavan), kadınları ve azınlıkları üst yönetim pozisyonlarından ayıran görünmez engeldir."],
+[4,"Which is an example of SURFACE-level diversity?",["Age","Personal values","Personality","Work preferences"],"Surface-level diversity kolayca görülen farklardır: yaş, cinsiyet, ırk. Değerler, kişilik ve iş tercihleri deep-level diversity'dir."],
+[5,"Ethics refers to:",["Principles, values, and beliefs that define right and wrong behavior","Laws passed by government","Maximizing shareholder profit","An organization's traditions"],"Ethics (etik), doğru ve yanlış davranışı tanımlayan ilkeler, değerler ve inançlardır."],
+[5,"An employee who raises ethical concerns or issues to others is a:",["Whistle-blower","Idea champion","Change agent","Social entrepreneur"],"Whistle-blower, etik sorunları gündeme getiren çalışandır. Yöneticiler bu kişileri korumalı ve öne çıkmaya teşvik etmelidir."],
+[5,"The CLASSICAL view says management's only social responsibility is to:",["Maximize profits","Protect and improve society's welfare","Protect the environment","Maximize employee happiness"],"Classical view (klasik görüş, Milton Friedman): yönetimin tek sosyal sorumluluğu kârı maksimize etmektir. Socioeconomic view buna toplumun refahını korumayı ve geliştirmeyi de ekler."],
+[6,"Organizational change is any alteration of:",["People, structure, or technology","Prices, sales, or taxes","Goals only","The CEO"],"Organizational change, örgütte insanlarda, yapıda veya teknolojide yapılan her türlü değişikliktir."],
+[6,"Someone who acts as a catalyst and takes responsibility for managing the change process is a:",["Change agent","Stakeholder","Maverick","Figurehead"],"Change agent (değişim ajanı), değişimi başlatan ve yöneten kişidir. Bu bir yönetici, bir çalışan veya dışarıdan bir danışman olabilir."],
+[6,"Taking creative ideas and turning them into useful products or work methods is:",["Innovation","Creativity","Design thinking","Environmental scanning"],"Creativity (yaratıcılık) fikirleri özgün şekilde birleştirmektir. Innovation (inovasyon) bu fikirleri faydalı ürün veya yöntemlere dönüştürmektir."],
+[7,"The view that managers are directly responsible for an organization's success or failure is the:",["Omnipotent view","Symbolic view","Classical view","Geocentric view"],"Omnipotent view: yönetici başarı ve başarısızlıktan doğrudan sorumludur. Symbolic view: sonuçları büyük ölçüde yöneticinin kontrolü dışındaki dış güçler belirler."],
+[7,"Stakeholders are:",["Any constituencies in the organization's environment affected by its decisions and actions","Only shareholders","Only employees","Only competitors"],"Stakeholders (paydaşlar), örgütün kararlarından etkilenen tüm gruplardır: çalışanlar, müşteriler, tedarikçiler, toplum, devlet, hissedarlar."],
+[8,"Planning is the management function that involves:",["Setting goals, establishing strategies, and developing plans to coordinate work","Monitoring and correcting work","Motivating employees","Arranging work into departments"],"Planning: hedef koymak, strateji belirlemek ve işleri koordine edecek planlar geliştirmek. Diğer şıklar controlling, leading ve organizing'i tanımlar."],
+[8,"Short-term plans cover:",["One year or less","Three to five years","Beyond three years","Ten years"],"Short-term plans bir yıl veya daha kısa süreyi kapsar. Long-term plans ise üç yıldan uzun süreyi kapsar."],
+[8,"What is the difference between goals and plans?",["Goals are desired outcomes; plans are documents outlining how goals will be met","They are the same thing","Plans are desired outcomes; goals describe how to achieve them","Goals are short-term; plans are long-term"],"Goals (hedefler) ulaşılmak istenen sonuçlardır. Plans (planlar) bu hedeflere nasıl ulaşılacağını anlatan belgelerdir."]
+],
+medium:[
+[1,"A factory's workers suddenly go on strike and the plant manager steps in to resolve the crisis. Which Mintzberg role is this?",["Disturbance handler","Entrepreneur","Monitor","Figurehead"],"Disturbance handler bir decisional (karar) rolüdür: beklenmedik önemli sorunlarda düzeltici adım atmak. Grev bunun tipik örneğidir."],
+[1,"Which skill becomes MORE important as a manager moves up to top management?",["Conceptual skills","Technical skills","Clerical skills","All skills matter equally at every level"],"Üst kademeye çıktıkça conceptual skills (soyut ve karmaşık durumları düşünebilme) önem kazanır. Technical skills en çok first-line seviyesinde, human skills ise her seviyede önemlidir."],
+[1,"A company reaches all its sales goals but wastes large amounts of money and materials doing so. The company is:",["Effective but not efficient","Efficient but not effective","Both efficient and effective","Neither efficient nor effective"],"Hedefe ulaştı, yani effective (sonuç). Kaynakları israf etti, yani efficient değil (araç)."],
+[2,"A manager keeps putting money into a failing project even though evidence shows it was a bad decision. This is:",["Escalation of commitment","Satisficing","Intuitive decision-making","Evidence-based management"],"Escalation of commitment: kararın yanlış olduğuna dair kanıt olmasına rağmen o karara daha çok bağlanmak."],
+[2,"A store manager reorders stock every Monday using a set checklist. This is best described as a:",["Programmed decision for a structured problem","Nonprogrammed decision for an unstructured problem","Decision under uncertainty","Intuitive decision"],"Tekrarlanan, rutin ve prosedürle çözülen kararlar programmed decision'dır ve structured (yapılandırılmış) problemler için kullanılır."],
+[2,"A ski resort manager uses 10 years of snowfall data to estimate the probability of heavy, normal, or light snow. The decision is made under:",["Risk","Certainty","Uncertainty","Escalation"],"Risk koşulunda olasılıklar, örneğin geçmiş verilerle tahmin edilebilir. Uncertainty'de makul olasılık tahmini yoktur; certainty'de ise tüm sonuçlar bilinir."],
+[2,"In a salary negotiation, a manager fixates on the candidate's first salary figure and ignores later information. This is:",["Anchoring effect","Confirmation bias","Availability bias","Overconfidence bias"],"Anchoring effect: ilk bilgiye (ilk rakama) takılıp sonraki bilgilere göre ayarlama yapamamak."],
+[2,"After a good quarter a manager credits his strategy; after a bad one he blames the economy. This is:",["Self-serving bias","Hindsight bias","Framing bias","Randomness bias"],"Self-serving bias: başarıyı kendine mal etmek, başarısızlık için dış etkenleri suçlamak."],
+[3,"A U.S. company opens a branch in Japan and lets Japanese managers run it, believing they know local practices best. This attitude is:",["Polycentric","Ethnocentric","Geocentric","Parochial"],"Polycentric: ev sahibi ülkenin yöneticileri en iyisini bilir. Ethnocentric: kendi ülkemizin yöntemleri en iyisidir. Geocentric: dünyanın her yerinden en iyiyi kullan."],
+[3,"A Turkish entrepreneur pays a fee to use a global fast-food chain's name and operating methods. This is:",["Franchising","Licensing","Joint venture","Foreign subsidiary"],"Franchising: marka adını ve işletme yöntemlerini kullanma hakkı, genelde hizmet sektöründe. Licensing: teknolojiyi veya ürün özelliklerini kullanma hakkı, genelde üretimde."],
+[3,"An MNC lets each country's managers make their own decisions, so management differs by country. This is a:",["Multidomestic corporation","Global company","Transnational organization","Exporter"],"Multidomestic corporation kararları yerel ülkeye devreder (decentralized). Global company ise kararları merkezde, ana ülkede tutar."],
+[4,"Women in a finance firm are left out of informal mentoring and given light workloads that don't lead to promotion. This form of discrimination is:",["Exclusion","Intimidation","Incivility","Mockery and insults"],"Exclusion (dışlama): kişileri iş fırsatlarından, sosyal etkinliklerden veya mentorluktan uzak tutmak. Kasıtsız da olabilir."],
+[4,"A company supports a network of employees who share a common dimension of diversity (e.g., working parents). This is a(n):",["Employee resource group","Mentoring program","Diversity skills training","Skunk works"],"Employee resource groups, ortak bir çeşitlilik boyutunu paylaşan çalışanlardan oluşan gruplardır."],
+[4,"Two team members are the same age and gender but clash because one values stability and the other loves risk. Their difference is:",["Deep-level diversity","Surface-level diversity","Ethnicity","Not a form of diversity"],"Değerler, kişilik ve iş tercihleri dışarıdan görünmez; bunlar deep-level diversity'dir."],
+[5,"A firm does only what the law requires on environmental issues and nothing more. Its green approach is:",["Legal (light green) approach","Market approach","Stakeholder approach","Activist (dark green) approach"],"Legal (light green) yaklaşım: sadece yasaların gerektirdiğini yapmak. Activist (dark green) yaklaşım ise çevreyi korumanın yollarını aktif olarak arar."],
+[6,"Employees resist a new system because they received wrong information about it. The MOST appropriate technique is:",["Education and communication","Coercion","Negotiation","Manipulation and co-optation"],"Direnç yanlış bilgiden kaynaklanıyorsa education and communication kullanılır; avantajı yanlış anlamaları gidermesidir."],
+[6,"A powerful union must endorse a change. Management gives its leader a symbolic seat on the change committee to win support cheaply. This technique is:",["Manipulation and co-optation","Participation","Facilitation and support","Education and communication"],"Manipulation and co-optation ucuz ve kolaydır ama ters tepebilir ve değişim ajanının güvenilirliğini kaybettirebilir."],
+[6,"Lewin's three steps (unfreezing, changing, refreezing) belong to which metaphor?",["Calm waters metaphor","White-water rapids metaphor","Disruptive innovation","Design thinking"],"Calm waters metaforunda değişim ara sıra olan bir kesintidir ve Lewin'in 3 adımıyla yönetilir. White-water rapids metaforunda ise değişim süreklidir."],
+[6,"An employee has a chronic sense of urgency and an excessive competitive drive. She has a:",["Type A personality","Type B personality","Internal locus of control","High ego strength"],"Type A: sürekli acele hissi ve aşırı rekabetçilik, strese daha yatkın. Type B: rahat, sakin, değişimi kolay kabul eder."],
+[7,"Which is a characteristic of a STRONG culture?",["Most employees can tell stories about company history and heroes","Values are limited to top management","Culture sends contradictory messages","Little connection between values and behavior"],"Strong culture'da değerler geniş çapta paylaşılır ve çalışanlar şirketin hikâyelerini ve kahramanlarını bilir. Diğer şıklar weak culture özellikleridir."],
+[7,"A company holds an annual awards ceremony that celebrates employees who embody its core values. How does this transmit culture?",["Through rituals","Through language","Through stories","Through material artifacts and symbols"],"Rituals (ritüeller), temel değerleri ifade eden ve pekiştiren tekrarlanan etkinliklerdir. Yıllık ödül töreni klasik bir örnektir."],
+[8,"In an Istanbul office, the manager and each employee agree on goals together, and those goals are later used to evaluate performance. This is:",["Management by objectives (MBO)","Traditional goal-setting","Environmental scanning","Directional planning"],"MBO (management by objectives): hedefler karşılıklı anlaşmayla belirlenir ve performans değerlendirmede kullanılır. Traditional goal-setting'de hedefler yukarıdan aşağı iner."],
+[8,"A company's environment is highly uncertain. Its plans should be:",["Specific but flexible","Specific and rigid","Abandoned until the environment stabilizes","Long-term only"],"Belirsizlik yüksekse planlar specific ama flexible olmalı ve planlamaya devam edilmeli."],
+[8,"A manager screens news, competitor ads and industry reports to detect emerging trends. This is:",["Environmental scanning","Big data","MBO","Cloud computing"],"Environmental scanning: yeni trendleri yakalamak için bilgileri taramak. Competitor intelligence bunun bir türüdür."],
+[1,"Social media is best defined as:",["Forms of electronic communication where users create online communities to share ideas, information, and content","Data used for strategic decisions","Everyday things sharing data across the Internet","Storing data online rather than on a hard drive"],"Social media, kullanıcıların çevrim içi topluluklar kurup fikir ve içerik paylaştığı elektronik iletişim biçimleridir. Diğer şıklar business intelligence, IoT ve cloud computing'i (Bölüm 8) tanımlar."]
+],
+hard:[
+[2,"Outcome A: revenue $600,000, p = 0.5. Outcome B: $400,000, p = 0.3. Outcome C: $200,000, p = 0.2. What is the total expected revenue?",["$460,000","$400,000","$1,200,000","$520,000"],"Beklenen değer = Σ(gelir × olasılık) = 300.000 + 120.000 + 40.000 = 460.000 $.","Her geliri kendi olasılığıyla çarp, sonra topla."],
+[2,"Weights: Memory 10, Battery 8, Weight 6, Warranty 4, Display 3. A laptop is rated 9, 6, 8, 7, 9. What is its weighted total?",["241","39","249","231"],"10×9 + 8×6 + 6×8 + 4×7 + 3×9 = 90 + 48 + 48 + 28 + 27 = 241. Bu, karar sürecinin 5. adımıdır (alternatifleri analiz etme).","Her puanı kendi ağırlığıyla çarp."],
+[2,"Payoff matrix (rows = strategies; columns = CA1/CA2/CA3): S1 = 13,14,11; S2 = 9,15,18; S3 = 24,21,15; S4 = 18,14,28. A pessimistic manager uses maximin. Which strategy?",["Strategy 3","Strategy 4","Strategy 1","Strategy 2"],"Maximin = kötülerin en iyisi (kötümser yönetici). Satır minimumları: 11, 9, 15, 14. En büyüğü 15, yani Strategy 3.","Her satırın en küçüğünü bul, sonra en büyüğünü seç."],
+[2,"Payoff matrix (rows = strategies; columns = CA1/CA2/CA3): S1 = 13,14,11; S2 = 9,15,18; S3 = 24,21,15; S4 = 18,14,28. An optimistic manager uses maximax. Which strategy?",["Strategy 4","Strategy 3","Strategy 2","Strategy 1"],"Maximax = iyilerin en iyisi (iyimser yönetici). Satır maksimumları: 14, 18, 24, 28. En büyüğü 28, yani Strategy 4."],
+[2,"Regret matrix: S1 = 11,7,17; S2 = 15,6,10; S3 = 0,0,13; S4 = 6,7,0. Using minimax regret, which strategy is chosen?",["Strategy 4","Strategy 3","Strategy 2","Strategy 1"],"Her satırın en büyük pişmanlığı: 17, 15, 13, 7. Bunların en küçüğünü seç: 7, yani Strategy 4.","Her satırın en büyük pişmanlığını bul, sonra en küçüğünü seç."],
+[2,"Which is NOT an assumption of rational decision-making?",["The decision maker accepts the first 'good enough' solution","The problem is clear and unambiguous","A single, well-defined goal is to be achieved","All alternatives and consequences are known"],"Satisficing, bounded rationality'ye aittir. Tam rasyonellik, ödülü maksimize eden seçimi varsayar."],
+[2,"A manager assumes a new hire will be a star because he went to the same university as the best salesperson. This is:",["Representation bias","Availability bias","Selective perception bias","Randomness bias"],"Representation bias: gerçekte benzerlik olmayan yerde benzerlik görmek. Availability bias ise yakın zamanda olan olaylara fazla ağırlık vermektir."],
+[1,"Which pairing of Mintzberg role and category is INCORRECT?",["Liaison: Informational","Spokesperson: Informational","Negotiator: Decisional","Figurehead: Interpersonal"],"Liaison bir interpersonal roldür (figurehead ve leader ile birlikte). Informational roller: monitor, disseminator, spokesperson. Decisional roller: entrepreneur, disturbance handler, resource allocator, negotiator."],
+[2,"Which is NOT a characteristic of nonprogrammed decisions?",["The solution relies on procedures, rules, and policies","Made mostly at upper managerial levels","Goals are vague","The time frame for a solution is relatively long"],"Nonprogrammed kararlar muhakeme ve yaratıcılığa dayanır. Procedures, rules ve policies programmed kararlar içindir."],
+[2,"Which statement is a POLICY rather than a rule or procedure?",["'We pay competitive wages within our industry.'","'No smoking in the warehouse.'","'Step 1: scan receipt; Step 2: check ID; Step 3: issue refund.'","'Refunds are not given after 30 days.'"],"Policy yoruma açık bir yönergedir ('rekabetçi' ne demek?). Rule ne yapılıp yapılamayacağını kesin olarak söyler. Procedure sıralı adımlardır."],
+[8,"A company says 'employee welfare comes first' but promotes only managers who cut staff costs. This is a gap between:",["Stated goals and real goals","Strategic and operational plans","Specific and directional plans","Single-use and standing plans"],"Stated goals örgütün söyledikleridir. Real goals ise üyelerin davranışlarıyla ve ödüllendirilen şeylerle ortaya çıkan, gerçekten peşinden gidilen hedeflerdir."],
+[3,"An MNC has removed artificial geographic barriers and organizes by business function, not by country. It is a:",["Transnational (borderless) organization","Multidomestic corporation","Global company","Joint venture"],"Transnational (borderless) organization, yapay coğrafi sınırları ortadan kaldırmış MNC'dir."],
+[3,"Which is a GLOBE dimension that is NOT one of Hofstede's five?",["Humane orientation","Power distance","Uncertainty avoidance","Individualism–collectivism"],"Hofstede'nin 5 boyutu: individualism–collectivism, power distance, uncertainty avoidance, achievement–nurturing, long/short-term orientation. Humane orientation sadece GLOBE'da var."],
+[3,"In a global mind-set, 'openness to new ideas and experiences' is called:",["Psychological capital","Intellectual capital","Social capital","Parochialism"],"Intellectual capital = uluslararası iş bilgisi; psychological capital = yeni fikirlere açıklık; social capital = farklı insanlarla güvene dayalı ilişki kurabilme."],
+[4,"The Age Discrimination in Employment Act (1967) protects employees aged:",["40 and older","50 and older","65 and older","18 and older"],"Age Discrimination in Employment Act, 40 yaş ve üzerindeki çalışanları ayrımcılığa karşı korur."],
+[5,"Which situation would INCREASE the issue intensity of an ethical dilemma?",["The harm is immediate and falls on people the decision maker feels close to","The harm is spread thinly across distant people years from now","People disagree about whether the action is wrong","Harm is very unlikely"],"Issue intensity şunlarla artar: zararın büyüklüğü, yanlış olduğu konusunda uzlaşma, zarar olasılığı, sonuçların yakınlığı (immediacy), mağdura yakınlık (proximity) ve etkinin yoğunluğu (concentration)."],
+[5,"A company starts a recycling program only after it becomes a popular public demand. This is:",["Social responsiveness","Social obligation","Social responsibility","Classical view"],"Social responsiveness: popüler bir sosyal talebe tepki olarak harekete geçmek. Social obligation: sadece yasal ve ekonomik görevler. Social responsibility: bunların ötesinde, kendi niyetiyle doğruyu yapmak."],
+[5,"An employee follows his own ethical principles even when they conflict with the law or company norms. Which moral development level?",["Principled","Conventional","Preconventional","Not a moral development level"],"Principled en yüksek ahlaki gelişim seviyesidir: kişi kurallarla çelişse bile kendi etik ilkelerine göre davranır. Conventional: başkalarının beklentileri. Preconventional: kişisel sonuçlar (ceza veya ödül)."],
+[6,"According to the slides, which companies are MOST vulnerable to disruptive innovation?",["Large, established, highly profitable organizations","Small start-ups","Non-profits","Government agencies"],"Büyük, köklü ve çok kârlı şirketler kaybedecek en çok şeye sahiptir ve mevcut pazar ile teknolojiye en çok bağlıdır. Sadece sustaining innovation ile karşılık vermek yetmez."],
+[6,"A large firm creates a small, autonomous team, free from bureaucracy, to develop a radically new product. This is a:",["Skunk works","Employee resource group","Formal planning department","Sustaining-innovation team"],"Skunk works: büyük bir şirket içinde, bürokrasiden bağımsız, radikal inovasyon için kurulan küçük ve özerk ekip."],
+[6,"Employees resist a restructuring because they are fearful and anxious, so facilitation and support is used. Its main disadvantage is:",["It is expensive and has no guarantee of success","It may be illegal","It can backfire and hurt credibility","It opens doors for others to apply pressure"],"Facilitation and support pahalıdır ve başarı garantisi yoktur. 'Yasa dışı olabilir' coercion'ın, 'ters tepebilir' manipulation'ın, 'başkaları da baskı yapar' negotiation'ın dezavantajıdır."],
+[6,"Which condition does NOT make cultural change easier?",["The culture is strong and values are widely shared","A dramatic crisis occurs","Leadership changes hands","The culture is weak"],"Kriz, liderlik değişikliği ve zayıf kültür değişimi kolaylaştırır. Strong culture ise değişime direnir."],
+[6,"An employee is stressed because she doesn't clearly understand what her job requires. This stressor is:",["Role ambiguity","Role overload","Role conflict","Task demands"],"Role ambiguity: beklentiler belirsiz. Role overload: çok fazla iş. Role conflict: birbiriyle çatışan beklentiler."],
+[7,"On the environmental uncertainty matrix, which environment has the HIGHEST uncertainty?",["Dynamic and complex","Stable and simple","Stable and complex","Dynamic and simple"],"Environmental uncertainty iki boyutludur: değişim (stable→dynamic) ve karmaşıklık (simple→complex). Dynamic ve complex bir arada en yüksek belirsizliktir."],
+[8,"A firm signs a 10-year factory lease. Under the commitment concept, how far ahead should its plans extend?",["At least far enough to cover the 10-year lease","One year, because short-term plans are always better","Exactly three years, the long-term threshold","No plan is needed for leases"],"Commitment concept: planlar, yapıldıkları sırada verilen taahhütleri karşılayacak kadar ileriye uzanmalıdır. 10 yıllık kira, 10 yılı kapsayan plan gerektirir."]
+]};
+const TACTICS=[
+"Soru kökündeki NOT, EXCEPT, INCORRECT kelimelerini hemen fark et. Bu sorularda doğruyu değil, yanlış olanı arıyorsun.",
+"Tanım sorularında anahtar kelimeyi yakala: 'doing things right' = efficiency, 'good enough' = satisfice, 'mutually agreed' = MBO, 'invisible barrier' = glass ceiling.",
+"Senaryo sorularında önce kavram ailesini bul (bias mı, Mintzberg rolü mü, globalleşme yöntemi mi?), sonra o ailenin içindeki farkı ara.",
+"Birbirine çok benzeyen çiftleri ezberle: licensing ve franchising, strategic alliance ve joint venture, multidomestic ve global company, obligation, responsiveness ve responsibility.",
+"Hesap sorularında tabloyu satır satır yaz. Kafadan yapma; küçük bir çarpım hatası tüm puanı götürür.",
+"Emin olmadığın soruyu işaretle, geç, sınavın sonunda geri dön. Takılıp zaman kaybetme.",
+"Boş bırakmadan önce şıkları ele: iki şıkkı eleyebilirsen tahmin şansın %50'ye çıkar (yanlış cevap doğruyu götürmüyorsa).",
+"'Always', 'only', 'never' gibi kesin ifadelere şüpheyle bak; doğru cevap genelde daha dengeli bir ifadedir.",
+"Exhibit tablolarındaki 'ne zaman kullanılır / dezavantajı' eşleşmeleri sık sorulur; özellikle değişime direnç teknikleri (Exhibit 6-5)."
+];
+const FORMULAS=[
+"Expected value = Σ (gelir × olasılık). Örnek: 850.000×0,3 + 725.000×0,5 + 350.000×0,2 = 687.500 $",
+"Ağırlıklı puan = Σ (kriter ağırlığı × alternatif puanı). En yüksek toplam seçilir (Adım 6).",
+"Maximax (iyimser): her satırın en büyüğü → en büyüğünü seç.",
+"Maximin (kötümser): her satırın en küçüğü → en büyüğünü seç.",
+"Minimax regret: regret = sütundaki en büyük değer − hücre. Her satırın en büyük regret'i → en küçüğünü seç."
+];
+const REVIEW={
+1:["Manager: başkalarının işini koordine eden ve denetleyen kişi. Seviyeler: first-line, middle, top.","Organization'ın 3 özelliği: distinct purpose, people, deliberate structure.","Efficiency = doing things right (araç). Effectiveness = doing the right things (sonuç).","4 fonksiyon (POLC): planning, organizing, leading, controlling.","Mintzberg'in 10 rolü. Interpersonal: figurehead, leader, liaison. Informational: monitor, disseminator, spokesperson. Decisional: entrepreneur, disturbance handler, resource allocator, negotiator.","Katz'ın becerileri: technical (en çok first-line), human (her seviye), conceptual (en çok top). Ayrıca political skills.","Yöneticinin işini değiştiren odaklar: customer, technology, social media, innovation, sustainability, employees.","Universality of management: her tür ve boyuttaki örgütte, her seviyede yönetim gerekir."],
+2:["8 adım: problem → criteria → weights → alternatives → analyze → select → implement → evaluate.","Rational decision-making: mantıklı, tutarlı, değeri maksimize eden seçim.","Bounded rationality ve satisficing ('yeterince iyi'). Escalation of commitment: yanlış karara bağlılığı artırmak.","Intuitive decision-making: deneyim, his ve birikmiş yargı. Evidence-based management: en iyi kanıtı sistemli kullanmak.","Structured problem + programmed decision (procedure, rule, policy) vs unstructured problem + nonprogrammed decision.","Koşullar: certainty (sonuçlar bilinir), risk (olasılık tahmin edilir), uncertainty (tahmin bile yok).","12 bias: overconfidence, immediate gratification, anchoring, selective perception, confirmation, framing, availability, representation, randomness, sunk costs, self-serving, hindsight.","Design thinking ve big data: veri, ancak iyi muhakemeyle birlikte güçlüdür."],
+3:["Parochialism: sadece kendi gözünden bakmak.","Ethnocentric (ana ülke en iyisi), polycentric (yerel yönetici en iyisini bilir), geocentric (dünyadan en iyiler).","Ticari birlikler: EU (28 ülke, euro), NAFTA (ABD, Kanada, Meksika), ASEAN (10 ülke), AU, EAC, SAARC, TPP.","Küresel mekanizmalar: WTO (161 ülke, ticaret kuralları), IMF (188 ülke), World Bank Group, OECD (34 ülke).","MNC türleri: multidomestic (yerelde karar), global (merkezde karar), transnational/borderless (coğrafi sınır yok).","Globalleşme yolları (az yatırımdan çoğa): global sourcing → exporting/importing → licensing/franchising → strategic alliance/joint venture → foreign subsidiary.","Free market vs planned economy. National culture.","Hofstede'nin 5 boyutu ve GLOBE'un 9 boyutu. Global mind-set: intellectual, psychological, social capital."],
+4:["Workforce diversity: insanların farklı ve benzer olduğu yönler.","Surface-level (yaş, cinsiyet, ırk) vs deep-level (değerler, kişilik, iş tercihleri).","Faydalar 3 grupta: people management, organizational performance, strategic.","Bias → prejudice → stereotyping → discrimination.","Ayrımcılık biçimleri: discriminatory policies, sexual harassment, intimidation, mockery and insults, exclusion, incivility.","Glass ceiling: kadın ve azınlıkları üst yönetimden ayıran görünmez engel.","Yasalar: Equal Pay Act 1963, Title VII, ADEA (40+), ADA 1990, FMLA (12 hafta, 50+ çalışan), Lilly Ledbetter (180 gün).","Girişimler: mentoring, diversity skills training, employee resource groups."],
+5:["Classical view (sadece kâr) vs socioeconomic view (toplum refahı da).","Social obligation (yasal ve ekonomik görev), social responsiveness (popüler talebe tepki), social responsibility (kendi niyetiyle doğruyu yapmak).","Social screening: yatırımda sosyal kriter kullanmak.","Green yaklaşımlar (açıktan koyuya): legal (light green), market, stakeholder, activist (dark green). ISO 14000 ve Global 100 list.","Etik davranışı etkileyenler: moral development, individual characteristics (values, ego strength, locus of control), structural variables, culture, issue intensity.","Ahlaki gelişim: preconventional → conventional → principled.","Issue intensity'nin 6 faktörü: greatness of harm, consensus of wrong, probability of harm, immediacy, proximity, concentration.","Code of ethics, 5 adımlı etik ikilem süreci, ethics training, independent social audits, whistle-blower, social entrepreneur."],
+6:["Organizational change: people, structure veya technology değişimi. Change agent: değişimi yöneten katalizör.","Calm waters (Lewin: unfreeze → change → refreeze) vs white-water rapids (sürekli değişim).","Reactive vs proactive değişim. 4 alan: strategy, structure, technology, people (OD).","Direnç nedenleri: uncertainty, habit, fear of loss, örgüt hedefleriyle uyumsuz olduğu inancı.","6 teknik: education and communication, participation, facilitation and support, negotiation, manipulation and co-optation, coercion.","Kültür değişimini kolaylaştıranlar: dramatic crisis, liderlik değişimi, zayıf kültür.","Stress ve stressors: task, role (conflict, overload, ambiguity), interpersonal demands. Type A vs Type B.","Creativity vs innovation. İnovasyon değişkenleri: structural, cultural, HR (idea champion). Disruptive vs sustaining innovation. Skunk works."],
+7:["Omnipotent view (yönetici her şeyden sorumlu) vs symbolic view (dış güçler belirleyici).","Kısıtlar: external (çevre) ve internal (örgüt kültürü).","Dış çevre: economic, demographic, political/legal, sociocultural, technological, global.","Environmental uncertainty: change (stable→dynamic) × complexity (simple→complex).","Stakeholders ve iyi ilişkinin faydaları: tahmin edilebilirlik, inovasyon, güven, esneklik.","Org culture'ın 7 boyutu: attention to detail, outcome orientation, people orientation, team orientation, aggressiveness, stability, innovation and risk taking.","Strong vs weak culture. Kaynağı: kurucuların vizyonu.","Kültür nasıl öğrenilir: stories, rituals, material artifacts and symbols, language. Innovative, customer-responsive ve sustainability kültürleri."],
+8:["Planning'in 4 amacı: yön verir, belirsizliği azaltır, israfı azaltır, kontrol için standart koyar.","Goals (hedef) vs plans (plan). Financial vs strategic goals. Stated vs real goals.","Plan türleri: strategic/operational, long-term (3 yıl+)/short-term (1 yıl ve altı), specific/directional, single-use/standing.","Traditional goal-setting (yukarıdan aşağı), means-ends chain, MBO (karşılıklı hedef + performans değerlendirme).","İyi yazılmış hedefin 6 özelliği: sonuç odaklı, ölçülebilir, zaman çerçeveli, zorlayıcı ama ulaşılabilir, yazılı, iletilmiş.","Hedef koymanın 5 adımı: misyonu gözden geçir, kaynakları değerlendir, hedefleri belirle, yaz ve ilet, sonuçları gözden geçir.","Contingency factors: organizational level, environmental uncertainty, length of future commitments (commitment concept).","Environmental scanning, competitor intelligence. Dijital araçlar: data visualization, cloud computing, IoT."]
+};
+
+const LV={easy:{t:"Easy",d:"Temel tanımlar",c:"#7dd3c0"},medium:{t:"Medium",d:"Senaryo soruları",c:"#a78bfa"},hard:{t:"Hard",d:"Hesaplama ve ince farklar",c:"#ff6fa5"},all:{t:"Karışık 75",d:"Üç seviye karışık, gerçek sınav provası",c:"#f4b400"}};
+const Q={},IDS={easy:[],medium:[],hard:[]};
+for(const lv of ["easy","medium","hard"])RAW[lv].forEach((r,i)=>{const id=lv[0]+(i+1);Q[id]={id,lv,n:i+1,c:r[0],q:r[1],o:r[2],tr:r[3],h:r[4]};IDS[lv].push(id)});
+const PRAISE=["Helal olsun!","Tebrikler, aynen böyle devam!","Bravo, tam isabet!","Maşallah, çok iyisin!","Kafa çalışıyor!","Efsanesin!","Hocam bu iş sende!","Vay be, bildin!","Süpersin, durmak yok!","İşte bu!"];
+const STREAK={3:"3 doğru üst üste, ısınıyorsun!",5:"5'te 5! Durdurulamıyorsun!",10:"10 üst üste! 100 geliyor!",15:"15 üst üste! Hoca bile bu kadar bilmez!",20:"20 üst üste! Efsane modu açık!"};
+const OOPS=["Olsun, bir sonrakini kaparsın!","Hiç dert etme, devam!","Bunu öğrendin, artık unutmazsın!","Takılma, sıradakine odaklan!"];
+const STAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg>';
+const LSK="mgmtQuiz2";
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const OWL=document.getElementById("owl").innerHTML;
+document.getElementById("heroPet").innerHTML=OWL;
+const app=document.getElementById("app");
+
+let ST={view:"home",mode:"learn",theme:null,mute:false,bm:{},ses:{},cur:null,filter:"all",confirm:false,hintFor:null};
+
+/* ---------- storage ---------- */
+function save(){try{localStorage.setItem(LSK,JSON.stringify(ST))}catch(e){}}
+function load(d){
+  let s=null;
+  if(d&&d.ses)s=d;
+  else{try{s=JSON.parse(localStorage.getItem(LSK)||"null")}catch(e){}}
+  if(s&&typeof s==="object")ST=Object.assign(ST,s,{confirm:false,hintFor:null});
+  if(ST.view==="quiz"&&!ses())ST.view="home";
+  if(ST.view==="result"&&!ses())ST.view="home";
+}
+
+/* ---------- sound ---------- */
+let AC=null;
+function tone(f,t0,d,type,vol){const o=AC.createOscillator(),g=AC.createGain();o.type=type||"triangle";o.frequency.value=f;g.gain.setValueAtTime(0.0001,t0);g.gain.exponentialRampToValueAtTime(vol||0.25,t0+0.02);g.gain.exponentialRampToValueAtTime(0.0001,t0+d);o.connect(g).connect(AC.destination);o.start(t0);o.stop(t0+d+0.05)}
+function sfx(k){
+  if(ST.mute)return;
+  try{
+    AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==="suspended")AC.resume();const t=AC.currentTime;
+    if(k==="ok")[523,659,784,1047].forEach((f,i)=>tone(f,t+i*0.08,0.25));
+    else if(k==="bad"){tone(220,t,0.25,"square",0.12);tone(165,t+0.18,0.35,"square",0.12)}
+    else if(k==="streak"){[523,659,784,1047,1319].forEach((f,i)=>tone(f,t+i*0.07,0.3,"triangle",0.22));tone(1568,t+0.4,0.5,"sine",0.18)}
+    else if(k==="tap")tone(880,t,0.08,"sine",0.12);
+    else if(k==="win"){[[523,0],[523,.15],[523,.3],[659,.45],[784,.75],[659,1],[784,1.15],[1047,1.35]].forEach(([f,d])=>tone(f,t+d,d>1.3?0.9:0.22,"square",0.12));[523,659,784].forEach(f=>tone(f,t+1.35,0.9,"triangle",0.15))}
+  }catch(e){}
+}
+function confetti(n){
+  if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  const cf=document.getElementById("cf"),cols=["#ff6fa5","#a78bfa","#ffd166","#7dd3c0","#7cc6ff"];let h="";
+  for(let i=0;i<n;i++)h+=`<i style="left:${Math.random()*100}%;background:${cols[i%5]};animation-delay:${Math.random()*0.8}s;animation-duration:${1.8+Math.random()*1.4}s"></i>`;
+  cf.innerHTML=h;setTimeout(()=>cf.innerHTML="",3800);
+}
+
+/* ---------- sessions ---------- */
+const ses=()=>ST.cur&&ST.ses[ST.cur];
+function newSes(key,title,mode,ids){
+  const perm={};ids.forEach(id=>perm[id]=shuf([0,1,2,3]));
+  ST.ses[key]={key,title,mode,ids,perm,ans:{},i:0,done:false,streak:0,msg:{},t:Date.now()};
+  ST.cur=key;ST.view="quiz";ST.confirm=false;
+}
+function stats(s){
+  let ok=0,bad=0,em=0;
+  s.ids.forEach(id=>{const a=s.ans[id];if(a===undefined)em++;else if(a===0)ok++;else bad++});
+  return{ok,bad,em,n:s.ids.length,score:Math.round(ok/s.ids.length*100)};
+}
+const answered=s=>Object.keys(s.ans).length;
+
+/* ---------- top bar ---------- */
+function effTheme(){return ST.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}
+function chrome(){
+  if(ST.theme)document.documentElement.dataset.theme=ST.theme;else delete document.documentElement.dataset.theme;
+  document.getElementById("thm").textContent=effTheme()==="dark"?"Açık tema":"Koyu tema";
+  document.getElementById("snd").textContent=ST.mute?"Ses: kapalı":"Ses: açık";
+  document.getElementById("bmc").textContent=Object.keys(ST.bm).length;
+  const v=ST.view==="quiz"||ST.view==="result"?"home":ST.view;
+  ["home","review","marks"].forEach(k=>{const b=document.getElementById("n-"+k);if(v===k)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
+}
+
+/* ---------- views ---------- */
+function vHome(){
+  const m=ST.mode;
+  const cards=Object.keys(LV).map(lv=>{
+    const key=lv+"|"+m,s=ST.ses[key],L=LV[lv],n=lv==="all"?75:25;
+    let body,btn;
+    if(s&&!s.done){const a=answered(s);body=`<p>${a}/${n} cevaplandı, kaldığın yerden devam et.</p><div class="minibar"><i style="width:${a/n*100}%"></i></div>`;btn=`<button class="b p" data-act="resume" data-k="${key}">Devam et</button><button class="b s" data-act="start" data-lv="${lv}">Baştan</button>`}
+    else if(s&&s.done){const r=stats(s);body=`<p>Son puan: <b>${r.score}</b> · ${r.ok} doğru, ${r.bad} yanlış, ${r.em} boş</p>`;btn=`<button class="b p" data-act="start" data-lv="${lv}">Tekrar çöz</button><button class="b s" data-act="results" data-k="${key}">Sonuçlar</button>`}
+    else{body=`<p class="muted">${n} soru · her doğru ${lv==="all"?"1,33":"4"} puan</p>`;btn=`<button class="b p" data-act="start" data-lv="${lv}">Başla</button>`}
+    return `<div class="lvl"><span class="tag" style="background:${L.c}">${n} soru</span><h3>${L.t}</h3><p class="muted">${L.d}</p>${body}<div class="btns">${btn}</div></div>`;
+  }).join("");
+  const cs=ST.ses["custom|learn"]||ST.ses["custom|exam"];
+  return `<div class="card"><h2>Mod seç</h2>
+  <div class="seg">
+   <button data-act="mode" data-v="learn" aria-pressed="${m==="learn"}"><b>Öğrenme modu</b><span>Her cevaptan hemen sonra doğru cevap ve Türkçe açıklama. Baykuş seninle birlikte sevinir.</span></button>
+   <button data-act="mode" data-v="exam" aria-pressed="${m==="exam"}"><b>Sınav modu</b><span>Gerçek sınav gibi: cevaplar ve açıklamalar sınav bitince gösterilir. Cevabını değiştirebilir, boş bırakabilirsin.</span></button>
+  </div></div>
+  <div class="card"><h2>Seviye seç <span class="chip">${m==="learn"?"Öğrenme modu":"Sınav modu"}</span></h2><div class="lvls">${cards}</div>
+  ${cs&&!cs.done?`<div class="tip">Yarım kalan bir tekrar oturumun var: <b>${esc(cs.title)}</b>. <button class="b s" data-act="resume" data-k="${cs.key}" style="margin-left:6px">Devam et</button></div>`:""}
+  </div>
+  <div class="card"><h3>Neler var?</h3><ul class="feat"><li>3 seviye, toplam 75 soru</li><li>Türkçe açıklamalar</li><li>100 üzerinden otomatik puan</li><li>Doğru, yanlış, boş analizi</li><li>Bölüm bazında başarı</li><li>Soruları işaretleme</li><li>Kaldığın yerden devam</li><li>Taktikler ve hızlı tekrar</li></ul></div>`;
+}
+
+function vQuiz(){
+  const s=ses(),id=s.ids[s.i],q=Q[id],ord=s.perm[id],a=s.ans[id],learn=s.mode==="learn",done=learn&&a!==undefined,n=s.ids.length,r=stats(s),mk=!!ST.bm[id];
+  const ok=done&&a===0;
+  const opts=ord.map((o,k)=>{let c="";if(done){if(o===0)c="ok";else if(o===a)c="bad"}else if(!learn&&a===o)c="sel";return `<button class="opt ${c}" data-act="pick" data-o="${o}" ${done?"disabled":""}><b>${"ABCD"[k]}</b><span>${esc(q.o[o])}</span></button>`}).join("");
+  let fb="";
+  if(done){
+    const sk=ok&&s.msg[id]&&s.msg[id].sk?`<p class="streak">${s.msg[id].sk}</p>`:"";
+    fb=`<div class="fb ${ok?"ok":"bad"}"><h4>${esc(s.msg[id]?s.msg[id].h:(ok?"Doğru!":"Yanlış"))}</h4>${sk}${ok?"":`<p><b>Doğru cevap:</b> ${esc(q.o[0])}</p>`}<p>${esc(q.tr)}</p></div>`;
+  }
+  const hint=q.h&&!done?`<div class="hint">${ST.hintFor===id?"İpucu: "+esc(q.h):'<button data-act="hint">İpucu göster</button>'}</div>`:"";
+  const grid=s.ids.map((x,k)=>{const aa=s.ans[x];let c=k===s.i?"cur ":"";if(aa!==undefined)c+=learn?(aa===0?"ok":"bad"):"an";if(ST.bm[x])c+=" mk";return `<button class="${c}" data-act="goto" data-n="${k}" aria-label="Soru ${k+1}">${k+1}</button>`}).join("");
+  const last=s.i===n-1;
+  const conf=ST.confirm?`<div class="confirm"><p>${r.em?`<b>${r.em} soru boş</b> görünüyor${Object.keys(ST.bm).filter(x=>s.ids.includes(x)).length?", işaretlediğin sorular da var":""}. Yine de bitirmek istiyor musun?`:"Tüm soruları cevapladın. Sınavı bitirelim mi?"}</p><div class="btns"><button class="b p" data-act="finishYes">Evet, bitir</button><button class="b s" data-act="finishNo">Geri dön</button></div></div>`:"";
+  return `<div class="bar"><i style="width:${answered(s)/n*100}%"></i></div>
+  <div class="meta"><span><b>${esc(s.title)}</b> · ${learn?"Öğrenme":"Sınav"} modu · Soru <b>${s.i+1}</b>/${n}</span>${learn?`<span>Doğru: <b>${r.ok}</b> · Seri: <b>${s.streak}</b></span>`:`<span>Cevaplanan: <b>${answered(s)}</b>/${n}</span>`}</div>
+  <div class="card">
+   <div class="qtools"><span class="chip">Chapter ${q.c} · ${esc(CH[q.c])}</span><button class="bm" data-act="bm" data-id="${id}" aria-pressed="${mk}">${STAR}${mk?"İşaretli":"Sonra bak"}</button></div>
+   <div class="qhead"><div class="pet ${done?(ok?"ok":"bad"):""}">${OWL}</div><p class="q">${esc(q.q)}</p></div>
+   <div class="opts">${opts}</div>${hint}${fb}
+   <div class="ctrl">
+    <button class="b s" data-act="prev" ${s.i===0?"disabled":""}>Önceki</button>
+    ${!learn&&a!==undefined?'<button class="b s" data-act="clear">Cevabı sil</button>':""}
+    <span class="sp"></span>
+    ${last?"":`<button class="b ${learn&&!done?"s":"p"}" data-act="next">${(learn&&!done)||(!learn&&a===undefined)?"Boş bırak, geç":"Sonraki"}</button>`}
+    <button class="b ${last?"p":"s"}" data-act="finish">${learn?"Testi bitir":"Sınavı bitir"}</button>
+   </div>${conf}
+  </div>
+  <div class="card"><h3>Soru haritası</h3><div class="grid">${grid}</div>
+   <div class="legend">${learn?'<span><i style="background:var(--okbg);border-color:var(--ok)"></i>Doğru</span><span><i style="background:var(--badbg);border-color:var(--bad)"></i>Yanlış</span>':'<span><i style="background:var(--sel);border-color:var(--acc2)"></i>Cevaplandı</span>'}<span><i></i>Boş</span><span><i style="background:var(--sun);border-color:var(--sun);border-radius:50%"></i>İşaretli</span></div>
+  </div>`;
+}
+
+function vResult(){
+  const s=ses(),r=stats(s),p=r.score;
+  const t=p===100?"TAM PUAN! Helal olsun, efsanesin!":p>=90?"Muhteşem! 100'e çok az kaldı!":p>=75?"Çok iyi! Biraz daha, 100 senin!":p>=50?"Fena değil, yanlışlara bak, tekrar dene!":"Olsun, açıklamaları oku, ikinci turda patlatırsın!";
+  const by={};s.ids.forEach(id=>{const c=Q[id].c;by[c]=by[c]||{n:0,ok:0};by[c].n++;if(s.ans[id]===0)by[c].ok++});
+  const chs=Object.keys(by).sort((a,b)=>a-b);
+  const rows=chs.map(c=>{const x=by[c],pc=Math.round(x.ok/x.n*100),col=pc>=80?"var(--ok)":pc>=50?"var(--sun)":"var(--bad)";return `<div class="chrow"><span><b>Ch. ${c}</b> ${esc(CH[c])}</span><span class="tr"><i style="width:${pc}%;background:${col}"></i></span><span class="pc">${x.ok}/${x.n}</span></div>`}).join("");
+  const weak=chs.filter(c=>by[c].ok/by[c].n<0.6).map(c=>"Ch. "+c+" ("+CH[c]+")");
+  const best=chs.filter(c=>by[c].ok===by[c].n&&by[c].n>1).map(c=>"Ch. "+c);
+  const f=ST.filter,list=s.ids.filter(id=>{const a=s.ans[id];return f==="all"||(f==="bad"&&a!==undefined&&a!==0)||(f==="em"&&a===undefined)||(f==="ok"&&a===0)||(f==="mk"&&ST.bm[id])});
+  const items=list.map(id=>{const q=Q[id],a=s.ans[id],st=a===undefined?"em":a===0?"ok":"bad",lbl={ok:"Doğru",bad:"Yanlış",em:"Boş"}[st],mk=!!ST.bm[id];
+    return `<div class="rv ${st}"><div class="h"><span>Soru ${s.ids.indexOf(id)+1} · <span class="chip">Ch. ${q.c}</span> <span class="st ${st}">${lbl}</span></span><button class="bm" data-act="bm" data-id="${id}" aria-pressed="${mk}">${STAR}${mk?"İşaretli":"İşaretle"}</button></div>
+    <p class="qq">${esc(q.q)}</p>${st==="bad"?`<p><b>Senin cevabın:</b> ${esc(q.o[a])}</p>`:""}<p><b>Doğru cevap:</b> ${esc(q.o[0])}</p><p class="ex">${esc(q.tr)}</p></div>`}).join("")||'<p class="muted">Bu filtrede soru yok.</p>';
+  const fl=[["all","Tümü",r.n],["bad","Yanlış",r.bad],["em","Boş",r.em],["ok","Doğru",r.ok],["mk","İşaretli",s.ids.filter(id=>ST.bm[id]).length]];
+  return `<div class="card end"><div class="pet ${p>=75?"ok":p<50?"bad":""}">${OWL}</div>
+   <p class="muted" style="margin:0">${esc(s.title)} · ${s.mode==="learn"?"Öğrenme":"Sınav"} modu bitti</p>
+   <div class="big">${p}</div><h2>${t}</h2>
+   <div class="stats"><div class="stat ok"><b>${r.ok}</b>Doğru</div><div class="stat bad"><b>${r.bad}</b>Yanlış</div><div class="stat em"><b>${r.em}</b>Boş</div></div>
+   <div class="btns" style="justify-content:center;margin-top:14px">${r.bad+r.em?'<button class="b p" data-act="retryWrong">Yanlış ve boşları tekrar çöz</button>':""}<button class="b s" data-act="restart">Baştan çöz</button><button class="b s" data-act="home">Ana sayfa</button></div>
+  </div>
+  <div class="card"><h2>Bölüm bazında başarı</h2>${rows}
+   ${weak.length?`<div class="tip"><b>Tekrar etmen gerekenler:</b> ${esc(weak.join(", "))}. 'Taktikler ve hızlı tekrar' bölümünde bu bölümlerin özetleri var.</div>`:`<div class="tip"><b>Harika!</b> Her bölümde %60'ın üzerindesin.${best.length?" Tam yaptığın bölümler: "+esc(best.join(", "))+".":""}</div>`}
+  </div>
+  <div class="card"><h2>Cevap analizi ve açıklamalar</h2>
+   <div class="filters">${fl.map(([k,l,c])=>`<button data-act="filter" data-f="${k}" aria-pressed="${f===k}">${l} (${c})</button>`).join("")}</div>${items}</div>`;
+}
+
+function vReview(){
+  return `<div class="card"><h2>Sınav taktikleri</h2><ol class="tactics">${TACTICS.map(t=>`<li>${esc(t)}</li>`).join("")}</ol></div>
+  <div class="card"><h2>Formüller (Chapter 2)</h2><div class="formula">${FORMULAS.map(t=>`<div>${esc(t)}</div>`).join("")}</div></div>
+  <div class="card"><h2>Hızlı tekrar</h2><p class="muted" style="margin-top:0">Her bölümün sınavda en çok çıkan kavramları. Başlığa dokunarak aç.</p>
+  ${Object.keys(REVIEW).map(c=>`<details><summary>Chapter ${c} · ${esc(CH[c])}</summary><ul>${REVIEW[c].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`).join("")}</div>`;
+}
+
+function vMarks(){
+  const ids=Object.keys(ST.bm).filter(id=>Q[id]);
+  if(!ids.length)return `<div class="card end"><div class="pet">${OWL}</div><h2>Henüz işaretli soru yok</h2><p class="muted">Soru çözerken 'Sonra bak' düğmesine bas, sorular burada birikir.</p><button class="b p" data-act="home">Testlere git</button></div>`;
+  return `<div class="card"><h2>İşaretlediğin sorular (${ids.length})</h2><p class="muted" style="margin-top:0">Hepsini öğrenme modunda tekrar çözebilir ya da cevaplarına buradan bakabilirsin.</p>
+  <div class="btns"><button class="b p" data-act="practiceMarks">İşaretlileri çöz</button><button class="b s" data-act="clearMarks">Tüm işaretleri kaldır</button></div></div>
+  <div class="card">${ids.map(id=>{const q=Q[id];return `<div class="rv"><div class="h"><span><span class="chip">${LV[q.lv].t} · Ch. ${q.c}</span></span><button class="bm" data-act="bm" data-id="${id}" aria-pressed="true">${STAR}Kaldır</button></div><p class="qq">${esc(q.q)}</p><details><summary>Cevabı göster</summary><p><b>Doğru cevap:</b> ${esc(q.o[0])}</p><p class="ex" style="margin-bottom:14px">${esc(q.tr)}</p></details></div>`}).join("")}</div>`;
+}
+
+function render(){
+  chrome();
+  const v=ST.view;
+  app.innerHTML=v==="quiz"&&ses()?vQuiz():v==="result"&&ses()?vResult():v==="review"?vReview():v==="marks"?vMarks():vHome();
+  save();
+}
+
+/* ---------- actions ---------- */
+function finalize(){const s=ses();s.done=true;ST.view="result";ST.filter=s.mode==="exam"?"all":"bad";ST.confirm=false;const r=stats(s);if(r.score===100){sfx("win");confetti(140)}else if(r.score>=75)confetti(50);render();scrollTo({top:0})}
+app.addEventListener("click",e=>{
+  const b=e.target.closest("[data-act]");if(!b)return;
+  const act=b.dataset.act,s=ses();
+  switch(act){
+  case "mode":ST.mode=b.dataset.v;sfx("tap");break;
+  case "start":{const lv=b.dataset.lv,ids=lv==="all"?shuf([...IDS.easy,...IDS.medium,...IDS.hard]):IDS[lv];newSes(lv+"|"+ST.mode,LV[lv].t,ST.mode,ids);scrollTo({top:0});break}
+  case "resume":ST.cur=b.dataset.k;ST.view="quiz";ST.confirm=false;scrollTo({top:0});break;
+  case "results":ST.cur=b.dataset.k;ST.view="result";ST.filter="all";break;
+  case "pick":{
+    const id=s.ids[s.i],o=+b.dataset.o;
+    if(s.mode==="learn"){
+      if(s.ans[id]!==undefined)return;
+      s.ans[id]=o;
+      if(o===0){s.streak++;const sk=STREAK[s.streak];s.msg[id]={h:pick(PRAISE),sk};if(sk){confetti(40);sfx("streak")}else sfx("ok")}
+      else{s.streak=0;s.msg[id]={h:pick(OOPS)};sfx("bad")}
+    }else{s.ans[id]=o;sfx("tap");ST.confirm=false}
+    break}
+  case "clear":delete s.ans[s.ids[s.i]];break;
+  case "hint":ST.hintFor=s.ids[s.i];break;
+  case "prev":if(s.i>0)s.i--;ST.confirm=false;break;
+  case "next":if(s.i<s.ids.length-1)s.i++;ST.confirm=false;scrollTo({top:0});break;
+  case "goto":s.i=+b.dataset.n;ST.confirm=false;scrollTo({top:0});break;
+  case "finish":if(s.mode==="exam"||stats(s).em){ST.confirm=true;render();document.querySelector(".confirm")?.scrollIntoView({block:"center"});return}finalize();return;
+  case "finishYes":finalize();return;
+  case "finishNo":ST.confirm=false;break;
+  case "bm":{const id=b.dataset.id;if(ST.bm[id])delete ST.bm[id];else{ST.bm[id]=1;sfx("tap")}break}
+  case "filter":ST.filter=b.dataset.f;break;
+  case "retryWrong":{const ids=s.ids.filter(id=>s.ans[id]!==0);newSes("custom|learn","Yanlış ve boşlar","learn",ids);scrollTo({top:0});break}
+  case "restart":{const [lv,m]=s.key.split("|");if(lv==="custom")newSes(s.key,s.title,s.mode,shuf(s.ids));else{ST.mode=m;newSes(s.key,s.title,m,lv==="all"?shuf(s.ids):IDS[lv])}scrollTo({top:0});break}
+  case "practiceMarks":newSes("custom|learn","İşaretli sorular","learn",Object.keys(ST.bm).filter(id=>Q[id]));scrollTo({top:0});break;
+  case "clearMarks":ST.bm={};break;
+  default:return;
+  }
+  render();
+});
+document.getElementById("top").addEventListener("click",e=>{
+  const b=e.target.closest("[data-act]");if(!b)return;
+  const a=b.dataset.act;
+  if(a==="theme")ST.theme=effTheme()==="dark"?"light":"dark";
+  else if(a==="sound"){ST.mute=!ST.mute;if(!ST.mute)sfx("ok")}
+  else{ST.view=a;ST.confirm=false;scrollTo({top:0})}
+  render();
+});
+addEventListener("keydown",e=>{
+  if(ST.view!=="quiz"||e.target.closest("input,textarea"))return;
+  const s=ses();if(!s)return;
+  if(e.key==="ArrowRight"&&s.i<s.ids.length-1){s.i++;ST.confirm=false;render()}
+  else if(e.key==="ArrowLeft"&&s.i>0){s.i--;ST.confirm=false;render()}
+  else if("abcd1234".includes(e.key.toLowerCase())&&e.key.length===1){const k="abcd".indexOf(e.key.toLowerCase())>-1?"abcd".indexOf(e.key.toLowerCase()):+e.key-1;const btn=app.querySelectorAll(".opt")[k];if(btn&&!btn.disabled)btn.click()}
+});
+matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",()=>{if(!ST.theme)chrome()});
+function boot(d){load(d);render()}
+window.claude?.hot?.snapshot(()=>ST);
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??null);
+
+}
+</script>
+</body>
+</html>
